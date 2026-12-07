@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 108" fill="none" role="img" aria-label="Aperçu visuel de l'écosystème DIGIUP">
+  <defs>
+    <linearGradient id="gMain" x1="0" y1="0" x2="440" y2="108" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="gLine" x1="40" y1="54" x2="400" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="25%" stop-color="#ec4899"/>
+      <stop offset="50%" stop-color="#60a5fa"/>
+      <stop offset="75%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#a78bfa"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="438" height="106" rx="14" fill="url(#gMain)" stroke="rgba(255,255,255,0.14)"/>
+  <!-- Connection track -->
+  <path d="M52 54 H388" stroke="url(#gLine)" stroke-width="2.5" stroke-dasharray="5 5" stroke-linecap="round" opacity="0.75"/>
+  <!-- 5 Ecosystem Hub Nodes -->
+  <g transform="translate(52,54)">
+    <circle r="22" fill="#0f172a" stroke="#10b981" stroke-width="2"/>
+    <rect x="-8" y="-6" width="16" height="12" rx="2.5" stroke="#34d399" stroke-width="1.8"/>
+    <path d="M-4 -6 V-9 H4 V-6" stroke="#34d399" stroke-width="1.8"/>
+    <text y="36" text-anchor="middle" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="10" font-weight="600">Freelance</text>
+  </g>
+  <g transform="translate(136,54)">
+    <circle r="22" fill="#0f172a" stroke="#db2777" stroke-width="2"/>
+    <path d="M-7 2 L5 -7 V7 L-7 2 Z" stroke="#f472b6" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M-7 2 H-10 V-1 H-7" stroke="#f472b6" stroke-width="1.8"/>
+    <text y="36" text-anchor="middle" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="10" font-weight="600">Créateurs</text>
+  </g>
+  <g transform="translate(220,54)">
+    <circle r="24" fill="#1e1b4b" stroke="#60a5fa" stroke-width="2.2"/>
+    <rect x="-8" y="-6" width="16" height="12" rx="3" stroke="#93c5fd" stroke-width="1.8"/>
+    <circle cx="-3" cy="0" r="1.5" fill="#93c5fd"/>
+    <circle cx="3" cy="0" r="1.5" fill="#93c5fd"/>
+    <path d="M0 -6 V-10" stroke="#93c5fd" stroke-width="1.8" stroke-linecap="round"/>
+    <text y="36" text-anchor="middle" fill="#e0e7ff" font-family="system-ui,sans-serif" font-size="10" font-weight="700">IA Carrière</text>
+  </g>
+  <g transform="translate(304,54)">
+    <circle r="22" fill="#0f172a" stroke="#d97706" stroke-width="2"/>
+    <circle r="8" stroke="#fbbf24" stroke-width="1.8"/>
+    <polygon points="3,-3 0,3 -3,3 0,-3" fill="#fbbf24"/>
+    <text y="36" text-anchor="middle" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="10" font-weight="600">Métiers</text>
+  </g>
+  <g transform="translate(388,54)">
+    <circle r="22" fill="#0f172a" stroke="#7c3aed" stroke-width="2"/>
+    <path d="M-6 -6 H6 V0 C6 4 3 6 0 6 C-3 6 -6 4 -6 0 Z" stroke="#c4b5fd" stroke-width="1.8"/>
+    <path d="M0 6 V10 M-4 10 H4" stroke="#c4b5fd" stroke-width="1.8" stroke-linecap="round"/>
+    <text y="36" text-anchor="middle" fill="#cbd5e1" font-family="system-ui,sans-serif" font-size="10" font-weight="600">Défis XP</text>
+  </g>
+</svg>
